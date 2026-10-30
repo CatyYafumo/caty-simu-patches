@@ -59,7 +59,7 @@
     ],
     "10": "Soul Catalyst",
     "10_0": [
-        "Unfocused Shot: Whip Spirit",
+        "Focused Shot: Whip Spirit",
         "",
         "Homing, infinite parts of the weapon."
     ],
@@ -67,48 +67,48 @@
     "11_0": "Buff: Your strenght is empowered while unfocused.",
     "12": "Starlight Core",
     "12_0": [
-        "Filled with the madness hidden behind all seasons.",
-        "Surely this concealed power will tear open a hole in the sanctuary.",
+        "A stone made by the Eternity Guardian, infused in a starry force.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: Reliable God's Back",
-        "Eliminates enemy bullets behind you."
+        "Power Release: Stardust Defense",
+        "No one will stabs your back."
     ],
     "13": "Starlight Core",
     "13_0": [
-        "Unfocused Shot: Power of the Back",
+        "Unfocused Shot: Hunter Starlight Whip",
         "",
         "Aims shots at enemies behind the player options."
     ],
     "14": "Starlight Core",
     "14_0": [
-        "Focused Shot: Power of the Back",
+        "Unfocused Shot: Hunter Starlight Whip",
         "",
         "Aims shots at enemies behind the player options."
     ],
     "15": "Starlight Core",
-    "15_0": "Support Effect: Power items drop more often.",
+    "15_0": "Buff: Power items drop more often.",
     "16": "Unholy Thunder",
     "16_0": [
-        "The repulsive power keeping everything with the unholy energy",
-        "sealed within the earth will surely open the sanctuary's doors.",
+        "A stone made by the Profaner Guardian, impures the user.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: Overflowing Taboo",
-        "Applies a barrier to prevent being hit for a moderate time."
+        "Power Release: Perdition of Gods",
+        "Protects the user from being hit by enemies."
     ],
     "17": "Unholy Thunder",
     "17_0": [
-        "Unfocused Shot: Taboo Option",
+        "Unfocused Shot: Blazing Energy",
         "",
-        "The option itself can attack and shoots directly."
+        "An autonomous Impure Will."
     ],
     "18": "Unholy Thunder",
     "18_0": [
-        "Focused Shot: Taboo Option",
+        "Focused Shot: Blazing Energy",
         "",
-        "Options with attack power are concentrated into charms."
+        "Your orbs will be empowered by this power."
     ],
     "19": "Unholy Thunder",
-    "19_0": "Support Effect: Grazing enemy bullets sometimes deletes them.",
+    "19_0": "Buff: Close bullets will be destroyer sometimes.",
     "20": "Impure Blaze",
     "20_0": [
         "A stone made by the Profaner Guardian, it profanes even the most perfect.",
@@ -133,51 +133,51 @@
     "23_0": "Buff: If a bullet hits your orbs, they are sometimes destroyed.",
     "24": "Otherworldly Shade",
     "24_0": [
-        "The impermanent power of beasts with the mercilessness of that ",
-        "vast, unending Hell will surely tear a hole into the sanctuary.",
+        "A stone made by the Destruction Guardian, full of darkness within.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: The Spider's Thread",
-        "Not getting hit while the attack is active yields a bomb fragment."
+        "Power Release: Shadow Recovery",
+        "Not getting hit while the attack is active grants a bomb fragment."
     ],
     "25": "Otherworldly Shade",
     "25_0": [
-        "Unfocused Shot: Steller's Sea Eagle Flock",
+        "Unfocused Shot: Nightmare Handshake",
         "",
-        "Releases a flock of eagles directly in front of you."
+        "Releases friendly nightmares to hit your enemies."
     ],
     "26": "Otherworldly Shade",
     "26_0": [
-        "Focused Shot: Steller's Sea Eagle Flock",
+        "Focused Shot: Nightmare Handshake",
         "",
-        "Releases a flock of eagles directly in front of you."
+        "Releases friendly nightmares to hit your enemies."
     ],
     "27": "Otherworldly Shade",
-    "27_0": "Support Effect: Increases attack power against Wonder Stones.",
+    "27_0": "Buff: Breaks Soul Enemies' defense.",
     "28": "Mystic Mana",
     "28_0": [
-        "The gods' arcane power, filled with the force of the winds blowing ",
-        "through Youkai Mountain, will surely tear a hole into the sanctuary.",
+        "A stone made by the Destruction Guardian, best magical strenght.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: Arcane Spirit Strike",
-        "Unleashes a spiritual attack that releases offensive power and destroys enemy bullets."
+        "Power Release: Magical Arcanum",
+        "Unleashes a great blast that will destroy enemy bullets."
     ],
     "29": "Mystic Mana",
     "29_0": [
-        "Unfocused Shot: Arcane Serpent",
+        "Unfocused Shot: Nebulous Witchcraft",
         "",
-        "Releases a snake that attacks the enemy."
+        "Releases nebula blasts to beat your enemy."
     ],
     "30": "Mystic Mana",
     "30_0": [
-        "Focused Shot: Arcane Serpent",
+        "Focused Shot: Nebulous Witchcraft",
         "",
-        "Releases a snake that attacks the enemy."
+        "Releases nebula blasts to beat your enemy."
     ],
     "31": "Mystic Mana",
-    "31_0": "Support Effect: Increases the duration of Abnormal Attacks.",
+    "31_0": "Buff: Increases the duration of Release Power.",
     "32": "Stone Debris",
     "32_0": [
-        "Absorbs the magical power of and mimics the Main Guardian Stone.",
+        "Absorbs the grand power of and mimics the Main Guardian Stone.",
         "* Slightly less effective than the actual thing."
     ],
     "33": "Stone Debris",
@@ -227,15 +227,15 @@
     ],
     "41": "Divine Echo",
     "41_0": [
-        "Unfocused Shot: Bloodstained Missile",
+        "Unfocused Shot: Tenacious Void Sword",
         "",
-        "A high-power, extensive carpet bombing."
+        "A high-power, extensive void slashes."
     ],
     "42": "Divine Echo",
     "42_0": [
-        "Focused Shot: Bloodstained Missile",
+        "Focused Shot: Tenacious Void Sword",
         "",
-        "A high-power, extensive carpet bombing."
+        "A high-power, extensive void slashes."
     ],
     "43": "Divine Echo",
     "43_0": "Buff: Guardian Attack Gauge fills up faster.",
@@ -249,62 +249,62 @@
     ],
     "45": "Soul Catalyst",
     "45_0": [
-        "Unfocused Shot: Icicle Shot",
+        "Unfocused Shot: Whip Spirit",
         "",
-        "A small ice shot that tends to attack things in front of you."
+        "A whip that will shoot all in front of you."
     ],
     "46": "Soul Catalyst",
     "46_0": [
-        "Focused Shot: Icicle Shot",
+        "Focused Shot: Whip Spirit",
         "",
-        "A small ice shot that tends to attack things in front of you."
+        "A whip that will shoot all in front of you."
     ],
     "47": "Soul Catalyst",
     "47_0": "Buff: Your strenght is empowered while unfocused.",
     "48": "Starlight Core",
     "48_0": [
-        "Filled with the madness hidden behind all seasons.",
-        "Surely this concealed power will tear open a hole in the sanctuary.",
+        "A stone made by the Eternity Guardian, infused in a starry force.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: Reliable God's Back",
-        "Eliminates enemy bullets behind you."
+        "Power Release: Stardust Defense",
+        "No one will stabs your back."
     ],
     "49": "Starlight Core",
     "49_0": [
-        "Unfocused Shot: A World With Neither Front nor Back",
+        "Unfocused Shot: Hunter Starlight Whip",
         "",
-        "Shoots into those probable blind spots behind you."
+        "Aims shots at enemies behind the player options."
     ],
     "50": "Starlight Core",
     "50_0": [
-        "Focused Shot: A World With Neither Front nor Back",
+        "Unfocused Shot: Hunter Starlight Whip",
         "",
-        "Shoots into those probable blind spots behind you."
+        "Aims shots at enemies behind the player options."
     ],
     "51": "Starlight Core",
-    "51_0": "Support Effect: Power items drop more often.",
+    "51_0": "Buff: Power items drop more often.",
     "52": "Unholy Thunder",
     "52_0": [
-        "The repulsive power keeping everything with the unholy energy",
-        "sealed within the earth will surely open the sanctuary's doors.",
+        "A stone made by the Profaner Guardian, impures the user.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: Overflowing Taboo",
-        "Applies a barrier to prevent being hit for a moderate time."
+        "Power Release: Perdition of the Divine",
+        "Protects the user from being hit by enemies."
     ],
     "53": "Unholy Thunder",
     "53_0": [
-        "Unfocused Shot: Taboo Option",
+        "Unfocused Shot: Blazing Energy",
         "",
-        "The option creates a wall of offensive force."
+        "An autonomous Impure Will."
     ],
     "54": "Unholy Thunder",
     "54_0": [
-        "Unfocused Shot: Taboo Option",
+        "Focused Shot: Blazing Energy",
         "",
-        "The option creates a wall of offensive force."
+        "Your orbs will be empowered by this power."
     ],
     "55": "Unholy Thunder",
-    "55_0": "Support Effect: Grazing enemy bullets sometimes deletes them.",
+    "55_0": "Buff: Close bullets will be destroyer sometimes.",
     "56": "Pure Blaze",
     "56_0": [
         "A stone made by the Profaner Guardian, it profanes even the most perfect.",
@@ -329,50 +329,50 @@
     "59_0": "Buff: If a bullet hits your orbs, they are sometimes destroyed.",
     "60": "Otherworldly Shade",
     "60_0": [
-        "The impermanent power of beasts with the mercilessness of that ",
-        "vast, unending Hell will surely tear a hole into the sanctuary.",
+        "A stone made by the Destruction Guardian, full of darkness within.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: The Spider's Thread",
-        "Not getting hit while the attack is active yields a bomb fragment."
+        "Power Release: Twisted Power",
+        "Not getting hit while the attack is active grants a bomb fragment."
     ],
     "61": "Otherworldly Shade",
     "61_0": [
-        "Unfocused Shot: Wolf Pack",
+        "Unfocused Shot: Nightmare Handshake",
         "",
-        "Releases a pack of wolves directly in front of you."
+        "Releases friendly nightmares to hit your enemies."
     ],
     "62": "Otherworldly Shade",
     "62_0": [
-        "Focused Shot: Wolf Pack",
+        "Focused Shot: Nightmare Handshake",
         "",
-        "Releases a pack of wolves directly in front of you."
+        "Releases friendly nightmares to hit your enemies."
     ],
     "63": "Otherworldly Shade",
-    "63_0": "Support Effect: Increases attack power against Wonder Stones.",
+    "63_0": "Buff: Breaks Soul Enemies' defense.",
     "64": "Mystic Mana",
     "64_0": [
-        "The gods' arcane power, filled with the force of the winds blowing ",
-        "through Youkai Mountain, will surely tear a hole into the sanctuary.",
+        "A stone made by the Destruction Guardian, best magical strenght.",
+        "It will be the best weapon for this moment for sure.",
         "",
-        "Abnormal Attack: Arcane Spirit Strike",
-        "Unleashes a spiritual attack that releases offensive power and destroys enemy bullets."
+        "Power Release: Ritual of Destruction",
+        "Unleashes a great blast that will destroy enemy bullets."
     ],
     "65": "Mystic Mana",
     "65_0": [
-        "Unfocused Shot: Indigenous Frog",
+        "Unfocused Shot: Unknown Lumos",
         "",
-        "Releases explosive frogs."
+        "Releases nebula blasts to beat your enemy."
     ],
     "66": "Mystic Mana",
     "66_0": [
-        "Focused Shot: Indigenous Frog",
+        "Focused Shot: Unknown Lumos",
         "",
-        "Releases explosive frogs."
+        "Releases nebula blasts to beat your enemy."
     ],
     "67": "Mystic Mana",
-    "67_0": "Support Effect: Increases the duration of Abnormal Attacks.",
+    "67_0": "Buff: Increases the duration of Release Power.",
     "68": "Stone Debris",
-    "68_0": "Absorbs the magical power of and mimics the Main Guardian Stone.",
+    "68_0": "Absorbs the grand power of and mimics the Main Guardian Stone.",
     "69": "Stone Debris",
     "69_0": "Mimics the Main Guardian Stone.",
     "70": "Stone Debris",
