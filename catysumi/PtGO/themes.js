@@ -4,8 +4,17 @@
     "th20_03": "Love-Coloured Master Spark (F)",
     "th20_04": "The Concealed Four Seasons (S)",
     "th20_05": "The Only thing I Know for Real (M)",
-    "th20_06": "A Tiny, Tiny, Cleaver Commander (S)",
+    "th20_06": "A Tiny, Tiny, Clever Commander (S)",
     "th20_07": "The Tiger-Patterned Vaisravana (F)",
     "th20_08": "Plastic Mind (S)",
-    "th20_09": "Reverse Ideology (F)"
+    "th20_09": "Reverse Ideology (F)",
+    "th20_10": "Where is that Bustling Marketplace Now? ~ Immemorial Marketers (S)",
+    "th20_11": "Emotional Skyscraper ~ Cosmic Mind (SN)",
+    "th20_12": "A Jellyfish Attempts to Comprehend its Own Existance (S)",
+    "th20_13": "Like a Phoenix I Will Rise (A)",
+    "th20_14": "The Deviants Unobstructed Light ~ Kingdom of Nothingness (SN)",
+    "th20_15": "Night of Nights (F)",
+    "th20_16": "World of Empty Dreams (SN)",
+    "th20_17": "The Lost Emotion (SN)",
+    "th20_18": "Peaceful Romancer (SN)"
 }

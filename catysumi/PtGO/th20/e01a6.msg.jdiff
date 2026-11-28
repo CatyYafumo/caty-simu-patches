@@ -1,0 +1,232 @@
+{
+    "0": {
+        "0_0": {
+            "lines": [
+                "<ts$Byakuren  $Okina  $Yafumo  $Marisa  >The Myouren Temple..."
+            ]
+        },
+        "1_0": {
+            "lines": [
+                "The origin of the great revolution commited to change Gensokyo's law."
+            ]
+        },
+        "2_0": {
+            "lines": [
+                "<r$Byakuren  >Alright, lady Okina."
+            ]
+        },
+        "3_0": {
+            "lines": [
+                "<l$>Now that you finally saw all of the conditions and proposals of this alliance..."
+            ]
+        },
+        "4_0": {
+            "lines": [
+                "<l$>What is your final verdict?"
+            ]
+        },
+        "5_0": {
+            "lines": [
+                "<r$Okina  >Heh, It is a bit hard to admit."
+            ]
+        },
+        "6_0": {
+            "lines": [
+                "<l$>You all care too much about Gensokyo, more than I.",
+		"<l$>So I will allow your dreams come true."
+            ]
+        },
+         "7_0": {
+            "lines": [
+                "<r$Byakuren  >...Wonderful."
+            ]
+        },
+        "8_0": {
+            "lines": [
+                "<l$>I'm glad we can make a real paradise at last."
+            ]
+        },
+        "9_0": {
+            "lines": [
+                "<r$Okina  >Not too soon. I want to know exactly how you want to innovate."
+            ]
+        },
+        "10_0": {
+            "lines": [
+                "<r$Byakuren  >You already trusted on her. Now, trust on us."
+            ]
+        },
+        "11_0": {
+            "lines": [
+                "The Hakurei Shrine."
+            ]
+        },
+        "12_0": {
+            "lines": [
+                "Where the ultimate banquet of peace was taking place."
+            ]
+        },
+        "13_0": {
+            "lines": [
+                "<r$Marisa  >Alright, so you've been here Okina."
+            ]
+        },
+        "14_0": {
+            "lines": [
+                "<r$Okina  >Great magician, Marisa!"
+            ]
+        },
+        "15_0": {
+            "lines": [
+                "<l$>You have come to the banquet. Do not you?"
+            ]
+        },
+        "16_0": {
+            "lines": [
+                "<r$Marisa  >Ye, I supose it's like that."
+            ]
+        },
+        "17_0": {
+            "lines": [
+                "<l$>I have no doubts you solved the revolution all alone."
+            ]
+        },
+        "18_0": {
+            "lines": [
+                "<r$Okina  >Oh no. Reimu solved most of the incident."
+            ]
+        },
+        "19_0": {
+            "lines": [
+                "<l$>But thanks you to keep calm and help us to control the situation."
+            ]
+        },
+        "20_0": {
+            "lines": [
+                "<r$Marisa  >Oi, you speak like if I was angry."
+            ]
+        },
+        "21_0": {
+            "lines": [
+                "<l$>Welp, that's exactly how I'm feelin' now!"
+            ]
+        },
+        "22_0": {
+            "lines": [
+                "<l$>I bet you I could have resolved the incident even faster than you!"
+            ]
+        },
+        "23_0": {
+            "lines": [
+                "<r$Okina  >What kind of words are those for a sage!"
+            ]
+        },
+        "24_0": {
+            "lines": [
+                "<r$Marisa  >Whatever, I just want more protagonism-."
+            ]
+        },
+        "25_0": {
+            "lines": [
+                "<l$>Yafumo! You are here!"
+            ]
+        },
+        "26_0": {
+            "lines": [
+                "<l$>Honestly, I was worrying about you ze!"
+            ]
+        },
+        "27_0": {
+            "lines": [
+                "<r$Yafumo  >Hissss!"
+            ]
+        },
+        "28_0": {
+            "lines": [
+                "<l$>Ask the ducking first!"
+            ]
+        },
+        "29_0": {
+            "lines": [
+                "<l$>I have told ya that I don't like spontaneous hugs!"
+            ]
+        },
+        "30_0": {
+            "lines": [
+                "<r$Marisa  >Sorry sorry. I forgot!"
+            ]
+        },
+        "31_0": {
+            "lines": [
+                "<r$Okina  >Heheh. I love how the little warrior is sometimes so sensible~."
+            ]
+        },
+        "32_0": {
+            "lines": [
+                "<r$Yafumo  >And you call yourself a God of Obstacles..."
+            ]
+        },
+        "33_0": {
+            "lines": [
+                "<r$Okina  >You are misunderstanding me, little warrior."
+            ]
+        },
+        "34_0": {
+            "lines": [
+                "<r$Marisa  >What is that nickname of little warrior???",
+		"<l$>Sounds weird for her."
+            ]
+        },
+        "35_0": {
+            "lines": [
+                "<r$Yafumo  >Okay, let's eat. I'm still hungry."
+            ]
+        },
+        "36_0": {
+            "lines": [
+                "<r$Okina  >And there's that change of attitude-..."
+            ]
+        },
+        "37_0": {
+            "lines": [
+                "Marisa had a pending setting of score."
+            ]
+        },
+        "38_0": {
+            "lines": [
+                "From the reject of Okina to not participate in the \"incident\" she felt outraged."
+            ]
+        },
+        "39_0": {
+            "lines": [
+                "But a meeting with a friend paused it."
+            ]
+        },
+        "40_0": {
+            "lines": [
+                "However, Marisa is still forgetting about Caty's personal space."
+            ]
+        },
+        "41_0": {
+            "lines": [
+                "Yet Marisa wanted some more work."
+            ]
+        },
+        "42_0": {
+            "lines": [
+                "So Okina tried to reach an agreement with her."
+            ]
+        },
+        "43_0": {
+            "lines": [
+                "<c$Ending　No.15　— Spontaneous Affection$>"
+            ]
+        },
+        "44_0": {
+            "lines": [
+                "<c$Congratulations!$>",
+                "<c$Congratulations on your No Continue Clear!$>"
+            ]
+        }
+    }
+}

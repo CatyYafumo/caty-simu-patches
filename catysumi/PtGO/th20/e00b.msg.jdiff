@@ -1,0 +1,87 @@
+{
+    "0": {
+        "0_0": {
+            "lines": [
+                "<ts$Yafumo  >The Mansion of the Profaner..."
+            ]
+        },
+        "1_0": {
+            "lines": [
+                "There, a great duel seemed to dawn at last..."
+            ]
+        },
+        "2_0": {
+            "lines": [
+                "<r$Yafumo  >I can't believe this coming from you, Reimu."
+            ]
+        },
+        "3_0": {
+            "lines": [
+                "<l$>I saw in you a soul strong for peace..."
+            ]
+        },
+        "4_0": {
+            "lines": [
+                "<l$>but I find you HERE in front of me, destroying EVERYTHING in despair!"
+            ]
+        },
+        "5_0": {
+            "lines": [
+                "<l$>How could you even been able to reach this point? You've made me utterly GRIEVED!"
+            ]
+        },
+        "6_0": {
+            "lines": [
+                "<l$>..."
+            ]
+        },
+        "7_0": {
+            "lines": [
+                "<l$>I'm tired of arguing you like this..."
+            ]
+        },
+        "8_0": {
+            "lines": [
+                "<l$>I'll be indulgent with you for one LAST time, I'll tell them the alliance is over..."
+            ]
+        },
+        "9_0": {
+            "lines": [
+                "<l$>But don't think this will END as if NOTHING happened!"
+            ]
+        },
+        "10_0": {
+            "lines": [
+                "<l$>I want you to reflect on what you've done."
+            ]
+        },
+        "11_0": {
+            "lines": [
+                "<l$>Let it serve as a LESSON for you for abandoning the",
+                "<l$>path of reason you're SUPPOSED to belong!"
+            ]
+        },
+        "12_0": {
+            "lines": [
+                "And so, with the words of the Profaner, the battle came to an end",
+                "along with the Myouren Temple's revolution..."
+            ]
+        },
+        "13_0": {
+            "lines": [
+                "Thanks to you... Gensokyo will no longer change,",
+                "and Reimu will no longer be seen as the same..."
+            ]
+        },
+        "14_0": {
+            "lines": [
+                "<c$Ending No.17 — The Alliance's Last Dictum$>"
+            ]
+        },
+        "15_0": {
+            "lines": [
+                "<c$What's the point of trying to go further...?$>"
+            ]
+        }
+    }
+}

@@ -1,0 +1,240 @@
+{
+    "0": {
+        "0_0": {
+            "lines": [
+                "<ts$Byakuren  $Okina  $Reimu  >The Myouren Temple..."
+            ]
+        },
+        "1_0": {
+            "lines": [
+                "The origin of the great revolution commited to change Gensokyo's law."
+            ]
+        },
+        "2_0": {
+            "lines": [
+                "<r$Byakuren  >Alright, lady Okina."
+            ]
+        },
+        "3_0": {
+            "lines": [
+                "<l$>Now that you finally saw all of the conditions and proposals of this alliance..."
+            ]
+        },
+        "4_0": {
+            "lines": [
+                "<l$>What is your final verdict?"
+            ]
+        },
+        "5_0": {
+            "lines": [
+                "<r$Okina  >Heh, It is a bit hard to admit."
+            ]
+        },
+        "6_0": {
+            "lines": [
+                "<l$>You all care too much about Gensokyo, more than I.",
+		"<l$>So I will allow your dreams come true."
+            ]
+        },
+         "7_0": {
+            "lines": [
+                "<r$Byakuren  >...Wonderful."
+            ]
+        },
+        "8_0": {
+            "lines": [
+                "<l$>I'm glad we can make a real paradise at last."
+            ]
+        },
+        "9_0": {
+            "lines": [
+                "<r$Okina  >Not too soon. I want to know exactly how you want to innovate."
+            ]
+        },
+        "10_0": {
+            "lines": [
+                "<r$Byakuren  >You already trusted on her. Now, trust on us."
+            ]
+        },
+        "11_0": {
+            "lines": [
+                "The Hakurei Shrine."
+            ]
+        },
+        "12_0": {
+            "lines": [
+                "Where the Ultimate Banquet of peace was taking place..."
+            ]
+        },
+        "13_0": {
+            "lines": [
+                "<r$Okina  >I must admit I feel very sorry about this, Reimu."
+            ]
+        },
+        "14_0": {
+            "lines": [
+                "<l$>But after all, you made a good job."
+            ]
+        },
+        "15_0": {
+            "lines": [
+                "<r$Reimu  >Whatever..."
+            ]
+        },
+        "16_0": {
+            "lines": [
+                "<l$>I would have preferred to do nothing. It wasn't even an incident."
+            ]
+        },
+        "17_0": {
+            "lines": [
+                "<r$Okina  >I understand."
+            ]
+        },
+        "18_0": {
+            "lines": [
+                "<l$>Is there anything I can do to pay you?"
+            ]
+        },
+        "19_0": {
+            "lines": [
+                "<r$Reimu  >Nothing. It's just..."
+            ]
+        },
+        "20_0": {
+            "lines": [
+                "<l$>I think I hurt Yafumo so much..."
+            ]
+        },
+        "21_0": {
+            "lines": [
+                "<l$>She only wanted to correct things, she always thought on me- but I didn't trust on her."
+            ]
+        },
+        "22_0": {
+            "lines": [
+                "<l$>It seems like I never saw her like a friend, as how she sees me."
+            ]
+        },
+        "23_0": {
+            "lines": [
+                "<r$Okina  >I'm sorry to put you into that, it was my fault."
+            ]
+        },
+        "24_0": {
+            "lines": [
+                "<r$Reimu  >...There's something that spins in my head."
+            ]
+        },
+        "25_0": {
+            "lines": [
+                "<r$Okina  >What do you mean?"
+            ]
+        },
+        "26_0": {
+            "lines": [
+                "<r$Reimu  >When I fought her, I felt a strong bind with Yukari."
+            ]
+        },
+        "27_0": {
+            "lines": [
+                "<l$>She had already an idea of Gensokyo's Order before she tried to speak to me about."
+            ]
+        },
+        "28_0": {
+            "lines": [
+                "<l$>I don't know if you knew, but she's her apprentice."
+            ]
+        },
+        "29_0": {
+            "lines": [
+                "<l$>So... perhaps Yukari has something to see on this..."
+            ]
+        },
+        "30_0": {
+            "lines": [
+                "<r$Okina  >Someone before told me about that.",
+                "<l$>But I didn't thought something like what you are saying..."
+            ]
+        },
+        "31_0": {
+            "lines": [
+                "<r$Reimu  >I will resume it to you:"
+            ]
+        },
+        "32_0": {
+            "lines": [
+                "<l$>What if Yukari secretly influenced Yafumo to motivate her to do that?"
+            ]
+        },
+        "33_0": {
+            "lines": [
+                "<l$>If that weren't the case, Yukari would already be here commenting about the",
+                "<l$>sake of Gensokyo. Don't you think?"
+            ]
+        },
+        "34_0": {
+            "lines": [
+                "<r$Okina  >So you think that Yukari has the responsibility..."
+            ]
+        },
+        "35_0": {
+            "lines": [
+                "<r$Reimu  >Okina, you told me you want to pay me... Then there is."
+            ]
+        },
+        "36_0": {
+            "lines": [
+                "<l$>I have already made too many mistakes, it will not happen again."
+            ]
+        },
+        "37_0": {
+            "lines": [
+                "<r$Okina  >Reimu, you don't even know how to contact Yukari.",
+                "<l$>Leave that to me."
+            ]
+        },
+        "38_0": {
+            "lines": [
+                "There were still loose ends after the great battle."
+            ]
+        },
+        "39_0": {
+            "lines": [
+                "Okina felt pity for Reimu and wanted to requite her."
+            ]
+        },
+        "40_0": {
+            "lines": [
+                "But something else was gnawing at Reimu."
+            ]
+        },
+        "41_0": {
+            "lines": [
+                "She knew about the relationship between her friend and the Youkai of boundaries."
+            ]
+        },
+        "42_0": {
+            "lines": [
+                "That was even the reason why she was afraid that",
+                "Yafumo wasn't smart enough to see through Yukari's whims."
+            ]
+        },
+        "43_0": {
+            "lines": [
+                "So here they go..."
+            ]
+        },
+        "44_0": {
+            "lines": [
+                "<c$ Ending No.12　— The Shadows of a Mastermind$>"
+            ]
+        },
+        "45_0": {
+            "lines": [
+                "<c$Congratulations!$>",
+                "<c$Congratulations on your No Continue Clear!$>"
+            ]
+        },
+    }
+}

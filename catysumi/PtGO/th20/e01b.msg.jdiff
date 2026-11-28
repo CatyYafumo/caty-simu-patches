@@ -1,0 +1,89 @@
+{
+    "0": {
+        "0_0": {
+            "lines": [
+                "<ts$Yafumo  >The Mansion of the Profaner..."
+            ]
+        },
+        "1_0": {
+            "lines": [
+                "There, a great duel seemed to dawn at last..."
+            ]
+        },
+        "2_0": {
+            "lines": [
+                "<r$Yafumo  >You show respect now that I demostrate power before you."
+            ]
+        },
+        "3_0": {
+            "lines": [
+                "<l$>Of course, this is how your putrid divine game works!",
+		"<l$>And because... I hate it."
+            ]
+        },
+        "4_0": {
+            "lines": [
+                "<l$>You were intimidated by the phantom menace,",
+		"<l$>you wanted to end it before it became true."
+            ]
+        },
+        "5_0": {
+            "lines": [
+                "<l$>Until it destroyed you and you pray for mercy!"
+            ]
+        },
+        "6_0": {
+            "lines": [
+                "<l$>However. If I hadn't put my fist at front I would have been the soil."
+            ]
+        },
+        "7_0": {
+            "lines": [
+                "<l$>... Yet blood is so useless..."
+            ]
+        },
+        "8_0": {
+            "lines": [
+                "<l$>... Return to your den of the doors."
+            ]
+        },
+        "9_0": {
+            "lines": [
+                "<l$>With the news that the alliance had disappeared."
+            ]
+        },
+        "10_0": {
+            "lines": [
+                "<l$>But you will see it engraved in your vitality...",
+		"<l$>that Gensokyo..."
+            ]
+        },
+        "11_0": {
+            "lines": [
+                "<l$>... is no longer Gensokyo..."
+            ]
+        },
+        "12_0": {
+            "lines": [
+                "And so, with the words of the Profaner, the battle came to an end",
+                "along with the Myouren Temple's revolution..."
+            ]
+        },
+        "13_0": {
+            "lines": [
+                "Maybe Gensokyo will no longer change, but",
+                "the Goddess will remember the scar more than herself..."
+            ]
+        },
+        "14_0": {
+            "lines": [
+                "<c$Ending No. 18 — Profaned Will by Breaking Dialog$>"
+            ]
+        },
+        "15_0": {
+            "lines": [
+                "<c$Is this how you wanted to end, hero...?$>"
+            ]
+        }
+    }
+}

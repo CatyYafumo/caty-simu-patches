@@ -1,0 +1,239 @@
+{
+    "0": {
+        "0_0": {
+            "lines": [
+                "<ts$Byakuren  $Yafumo  >(The Myouren temple uh?)"
+            ]
+        },
+        "1_0": {
+            "lines": [
+                "(I feel a scent of frustrated desires on it...)"
+            ]
+        },
+        "2_0": {
+            "lines": [
+                "<r$Byakuren  >My, a visit on your shrine."
+            ]
+        },
+        "3_0": {
+            "lines": [
+                "<l$>What a wounderful winged youkai visit us today?"
+            ]
+        },
+        "4_0": {
+            "lines": [
+                "<r$Yafumo  >Excuse me, but I am human. And I'm not from here."
+            ]
+        },
+        "5_0": {
+            "lines": [
+                "<r$Byakuren  >Oh I'm sorry. Anyway, both are welcome here."
+            ]
+        },
+        "6_0": {
+            "lines": [
+                "<r$Yafumo  >Thank you, I was looking for a refuge from the savage Gensokyo."
+            ]
+        },
+        "7_0": {
+            "lines": [
+                "<l$>You are that once-sealed magician, aren't you?"
+            ]
+        },
+        "8_0": {
+            "lines": [
+                "<r$Byakuren  >You know...?"
+            ]
+        },
+        "9_0": {
+            "lines": [
+                "<r$Yafumo  >That fear is rational. Yet all stories deserve to be known."
+            ]
+        },
+        "10_0": {
+            "lines": [
+                "<l$>I want to listen yours."
+            ]
+        },
+        "11_0": {
+            "lines": [
+                "<l$>If not, I will only ask..."
+            ]
+        },
+        "12_0": {
+            "lines": [
+                "<l$>Do you think Youkai and Humans may live together?"
+            ]
+        },
+        "13_0": {
+            "lines": [
+                "<r$Byakuren  >Our purpose is it."
+            ]
+        },
+        "14_0": {
+            "lines": [
+                "<l$>Not many people believe on that vision. But I choose believe on it."
+            ]
+        },
+        "15_0": {
+            "lines": [
+                "<l$>The different species of Gensokyo are not that different,",
+		"<l$>they all have the same value."
+            ]
+        },
+        "16_0": {
+            "lines": [
+                "<l$>For the ones who saw it, it won't be hard to understand."
+            ]
+        },
+        "17_0": {
+            "lines": [
+                "<l$>Moreover. Some Humans become Youkai, we don't have to reject them."
+            ]
+        },
+        "18_0": {
+            "lines": [
+                "<r$Yafumo  >That's all I wanted to hear..."
+            ]
+        },
+        "19_0": {
+            "lines": [
+                "<l$>The only existing difference is the one society rises."
+            ]
+        },
+        "20_0": {
+            "lines": [
+                "<l$>Even a Lion who eats Humans can accept other kind of meat."
+            ]
+        },
+        "21_0": {
+            "lines": [
+                "<l$>Then the one impossed rule is unique by ilusion."
+            ]
+        },
+        "22_0": {
+            "lines": [
+                "<r$Byakuren  >I didn't expect to meet someone who thinks like me."
+            ]
+        },
+        "23_0": {
+            "lines": [
+                "<l$>I have recovered faith to change this world by time."
+            ]
+        },
+        "24_0": {
+            "lines": [
+                "<r$Yafumo  >Faith is hope, but not \"do\" by itself."
+            ]
+        },
+        "25_0": {
+            "lines": [
+                "<l$>Have you thought about doing something real?"
+            ]
+        },
+        "26_0": {
+            "lines": [
+                "<r$Byakuren  >I've tried... A long ago..."
+            ]
+        },
+        "27_0": {
+            "lines": [
+                "<r$Yafumo  >Perhaps they see your will without support."
+            ]
+        },
+        "28_0": {
+            "lines": [
+                "<l$>It's hard to suceed against society alone.",
+		"<l$>So I offer you my will."
+            ]
+        },
+        "29_0": {
+            "lines": [
+                "<r$Byakuren  >That's... But... Imposible~!"
+            ]
+        },
+        "30_0": {
+            "lines": [
+                "<r$Yafumo  >You have already a team, a temple, a place of reunion."
+            ]
+        },
+        "31_0": {
+            "lines": [
+                "<l$>If you get people to reunite massively, you will stop being a Ghost."
+            ]
+        },
+        "32_0": {
+            "lines": [
+                "<l$>You will be their voice. And they will speak for you."
+            ]
+        },
+        "33_0": {
+            "lines": [
+                "<l$>Soon, sages will give away."
+            ]
+        },
+        "34_0": {
+            "lines": [
+                "<r$Byakuren  >Brilliant... So starting a protest could make us be heard."
+            ]
+        },
+        "35_0": {
+            "lines": [
+                "<l$>But, what about-..."
+            ]
+        },
+        "36_0": {
+            "lines": [
+                "<r$Yafumo  >I shouldn't get into this..."
+            ]
+        },
+        "37_0": {
+            "lines": [
+                "<r$Byakuren  >Don't worry. It's something with which I can succeed."
+            ]
+        },
+        "38_0": {
+            "lines": [
+                "<r$Yafumo  >Take on mind: It's not about surpassing. It's about word."
+            ]
+        },
+        "39_0": {
+            "lines": [
+                "<l$>Get to the highest's heart, and make them hear you..."
+            ]
+        },
+        "40_0": {
+            "lines": [
+                "<l$>I share bonds with a Sage and a Shrine Maiden.",
+		"<l$>When you make yourself known, I'll convince them."
+            ]
+        },
+        "41_0": {
+            "lines": [
+                "<l$>Otherwise, nothing may exist on their minds."
+            ]
+        },
+        "42_0": {
+            "lines": [
+                "<r$Byakuren  >I understand, count on me."
+            ]
+        },
+        "43_0": {
+            "lines": [
+                "<r$Yafumo  >From now I am your shadow.",
+		"<l$>I won't let you alone."
+            ]
+        },
+        "44_0": {
+            "lines": [
+                "<c$Ending No.?? — Rising Pure Reform: Sign of Revolt$>"
+            ]
+        },
+        "45_0": {
+            "lines": [
+                "<c$Congratulations!$>",
+                "<c$Congratulations on your No Continue Clear!$>"
+            ]
+        }
+    }
+}

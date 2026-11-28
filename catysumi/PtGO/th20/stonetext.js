@@ -384,125 +384,98 @@
     ],
     "72": "Eternal Void",
     "72_0": [
-        "From her research into the Incident Stones,",
-        "Patchouli gave Reimu a prophecy-like warning.",
-        "\"Based on the nature of the pyramid,",
-        "a pseudo-omnipotent youkai will appear there.\"",
-        "Reimu headed for the pyramid, just in case."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "73": "Divine Echo",
     "73_0": [
-        "The sculptor goddess, Keiki, conveyed her concerns to Reimu.",
-        "\"That pyramid might give birth to a false creator deity.",
-        "That deity will surely cause chaos on the surface world.\"",
-        "Reimu headed for the pyramid, just in case."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "74": "Soul Catalyst",
     "74_0": [
-        "According to Yuyuko, time stands still in the realm of the dead.",
-        "However, time appears to be passing abnormally inside the pyramid.",
-        "What could be going on?",
-        "Reimu decided to head back to the pyramid."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "75": "Starlight Core",
     "75_0": [
-        "\"This incident isn't over yet. If anything, it's only starting.\"",
-        "Okina Matara warned Reimu.",
-        "\"There's a dangerous youkai in the Fossilized Forest.\"",
-        "Reimu was about to reply 'why don't you go deal with it yourself?,",
-        "but Okina's overwhelming aura made her reluctantly set out to investigate."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "76": "Unholy Thunder",
     "76_0": [
-        "This stone is imbued with Satori Komeiji's power.",
-        "It lets her read the minds of others to some extent.",
-        "Perhaps that princess babbling about strange things",
-        "was actually telling the truth.",
-        "Reimu headed for the pyramid, half believing and half disbelieving."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "77": "Pure Blaze",
     "77_0": [
-        "Mulling over it carefully, Reimu concluded that this was all",
-        "the Lunarians' fault. Wanting to give them a piece of her mind,",
-        "she headed for the pyramid once again, aiming to reach the lunar ocean.",
-        "However, on the way there, the princess she ran into",
-        "told her something quite strange."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "78": "Mystic Mana",
     "78_0": [
-        "\"Head to the pyramid at once, won't you?\"",
-        "Zanmu, the oni from Hell, urged Reimu on.",
-        "Apparently, there is an information-devouring monster down there.",
-        "She claims that it's unthinkable to leave that monster alone.",
-        "Having been scolded for some reason, Reimu reluctantly headed back there."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "79": "Otherworldy Shade",
     "79_0": [
-        "Yuiman seemed to have visited her friend, Kanako.",
-        "She had been making complaints about some kind of monster appearing.",
-        "Since Sanae looked like she was a little hesitant,",
-        "Reimu thought she would take this opportunity to investigate.",
-        "The early bird gets the worm, after all."
+        "No more masking, no more secrets...",
+        "Reimu realized there was an absolute mastermind, someone who always",
+        "lurks in the border and shadows. Will she be finally right?"
     ],
     "80": "Eternal Void",
     "80_0": [
-        "This Incident Stone had the power of the Scarlet Devil Mansion's vampires.",
-        "Patchouli and Marisa looked into the stone together, and they found that",
-        "the stone was created solely to solve the incident.",
-        "The Incident Stones are only growing more powerful.",
-        "This could only mean that the incident has yet to end."
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ],
     "81": "Divine Echo",
     "81_0": [
-        "\"I haven't had enough fighting yet.\"",
-        "Marisa felt empty-headed when holding this stone.",
-        "It was made from the youkai energy of the Keiga Clan's monarch.",
-        "It told her where an incident was occurring.",
-        "\"The Fossilized Forest? Alright, just you wait!\""
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ],
     "82": "Soul Catalyst",
     "82_0": [
-        "\"You're still sitting around here?\"",
-        "Said Yukari Yakumo, grabbing Marisa from behind and pulling her into a gap.",
-        "\"So sorry. You're more suitable for this role than Reimu.\""
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ],
     "83": "Starlight Core",
     "83_0": [
-        "\"This incident isn't over yet. If anything, it's only starting.\"",
-        "Okina Matara warned Marisa.",
-        "\"There's a dangerous youkai in the Fossilized Forest.\"",
-        "Hearing Okina's strangely serious plea,",
-        "Marisa braced herself for the challenge ahead."
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ],
     "84": "Unholy Thunder",
     "84_0": [
-        "For some reason, Koishi Komeiji could be perceived near the Sanctuary.",
-        "\"You can see me, right? I think that means something bad might be going on.\"",
-        "Marisa had never received such a warning from Koishi, of all people,",
-        "so she headed for the pyramid with skepticism."
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ],
     "85": "Pure Blaze",
     "85_0": [
-        "The \"god who's skilled at crafting jewels\" that Eirin mentioned before",
-        "turned out to be Misumaru Tamatsukuri.",
-        "Upon meeting and hearing to what she had to say,",
-        "Marisa realized that Eirin had been hiding something important.",
-        "The Incident Stones would really come in handy from now on."
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ],
     "86": "Otherworldly Shade",
     "86_0": [
-        "This stone held the evil aura of Zanmu, an oni from Hell.",
-        "In exchange for letting Marisa use the stone to solve the incident,",
-        "Zanmu had a brutal request for her.",
-        "\"There was a deity slumbering within the depths of that pyramid, wasn't there?",
-        "Bring her to me. This is an order.\""
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ],
     "87": "Mystic Mana",
     "87_0": [
-        "Marisa had received some shocking news.",
-        "It turned out that Sanae had gotten into terrible trouble inside the pyramid!",
-        "Marisa felt responsible for egging her on to head in there.",
-        "But what kind of enemy could have beaten her up?",
-        "So she thought, as she challenged the pyramid once more."
+        "No more masking, no more secrets...",
+        "The guilt of Reimu made Okina make her a favour.",
+        "Now they both think the real influence is someone even more familiar."
     ]
 }

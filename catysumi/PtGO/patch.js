@@ -7,6 +7,6 @@
   "servers": [
     "https://mirrors.thpatch.net/catysumi/catysumi/ptgo/"
   ],
-  "title": "(TH20) (DEMO) Touhou Makakushin ~ Peace to Gensokyo's Order",
+  "title": "(TH20) Touhou Makakushin ~ Peace to Gensokyo's Order",
   "update": true
 }

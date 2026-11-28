@@ -83,14 +83,14 @@
         "",
         "* Press the OK button to watch the ending."
     ],
-    "12": "??????",
+    "12": "Unholy Sage",
     "12_0": "Clear the game with Okina without continuing.",
     "12_1": [
         "Cleared the game with Okina & \"Unholy Thunder\"",
         "",
         "* Press the OK button to watch the ending."
     ],
-    "13": "Unholy Sage",
+    "13": "??????",
     "13_0": "Clear the game with Okina without continuing.",
     "13_1": [
         "Cleared the game with Okina & \"Impure Blaze\"",
