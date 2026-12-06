@@ -59,9 +59,9 @@
     "107": "Abandoned Line \"Suicidal Thoughts in the Line\"",
     "108": "Past \"Overthought Built Destiny\"",
     "109": "Profanation \"Countless Silent Words\"-Impossible Star \"Trail of Limits\"",
-    "110": "Draconic Profaner \"Paths Painful Peace\"-Truth \"Tartarian Rhapsody\"",
+    "110": "Draconic Profaner\"Paths Painful Peace\"-\"Curse of Stillness and Confusion\"",
     "111": "\"Counter to Unreasonable Esence\"-Gap \"Butterfly Spiriting Away\"",
     "112": "\"Reign of Rooten Faith\"-\"Balance of Awareness and Unconsciousness\"",
-	"118": "Profound Field \"Modern Danmaku Barrier\"",
+    "118": "Profound Field \"Modern Danmaku Barrier\"",
     "119": "Profanation \"Power of Blasphemous Non-Rulers\"",
 }

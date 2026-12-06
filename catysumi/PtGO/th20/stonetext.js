@@ -305,7 +305,7 @@
     ],
     "55": "Unholy Thunder",
     "55_0": "Buff: Close bullets will be destroyer sometimes.",
-    "56": "Pure Blaze",
+    "56": "Impure Blaze",
     "56_0": [
         "A stone made by the Profaner Guardian, it profanes even the most perfect.",
         "It will be the best weapon for this moment for sure.",
@@ -313,7 +313,7 @@
         "Power Release: Impious Desolation",
         "Whatever it happens, all bullets convert into blazing counterattack arrows."
     ],
-    "57": "Pure Blaze",
+    "57": "Impure Blaze",
     "57_0": [
         "Focused Shot: Blazing Arrows",
         "",
@@ -325,7 +325,7 @@
         "",
         "Your orbs destroy bullets it collides with and counterattacks."
     ],
-    "59": "Pure Blaze",
+    "59": "Impure Blaze",
     "59_0": "Buff: If a bullet hits your orbs, they are sometimes destroyed.",
     "60": "Otherworldly Shade",
     "60_0": [
@@ -412,7 +412,7 @@
         "Reimu realized there was an absolute mastermind, someone who always",
         "lurks in the border and shadows. Will she be finally right?"
     ],
-    "77": "Pure Blaze",
+    "77": "Impure Blaze",
     "77_0": [
         "No more masking, no more secrets...",
         "Reimu realized there was an absolute mastermind, someone who always",
@@ -460,7 +460,7 @@
         "The guilt of Reimu made Okina make her a favour.",
         "Now they both think the real influence is someone even more familiar."
     ],
-    "85": "Pure Blaze",
+    "85": "Impure Blaze",
     "85_0": [
         "No more masking, no more secrets...",
         "The guilt of Reimu made Okina make her a favour.",

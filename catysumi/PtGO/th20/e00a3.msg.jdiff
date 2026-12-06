@@ -73,7 +73,7 @@
         },
         "14_0": {
             "lines": [
-                "<r$Reimu  >Ugh... What an agonizing day-..."
+                "<r$Reimu  >Ugh... What an agonizing day..."
             ]
         },
         "15_0": {
@@ -261,40 +261,46 @@
         },
         "51_0": {
             "lines": [
-                "Reimu found a surprise in her shrine."
+                "<r$Yafumo  >That's not true! You fell unconscious!",
+		"<l$>Byaku and I had to bring you back..."
             ]
         },
         "52_0": {
             "lines": [
-                "She found Yafumo ordering all her stuff as a relief technique."
+                "Reimu found a surprise in her shrine."
             ]
         },
         "53_0": {
             "lines": [
-                "However, Caty's strict sense of order beat Reimu."
+                "She found Yafumo ordering all her stuff as a relief technique."
             ]
         },
         "54_0": {
             "lines": [
-                "That's why, Reimu wanted to send the little girl to her home to rest."
+                "However, Caty's strict sense of order beat Reimu."
             ]
         },
         "55_0": {
             "lines": [
-                "Even so. Yafumo seemed to be very restless after the battle."
+                "That's why, Reimu wanted to send the little girl to her home to rest."
             ]
         },
         "56_0": {
             "lines": [
-                "Reimu's simple lifestyle still crossing with her friend's mathematical and actively lifestyle."
+                "Even so. Yafumo seemed to be very restless after the battle."
             ]
         },
         "57_0": {
             "lines": [
-                "<c$Ending　No.04　— Clash of the Lands' Daily Life$>"
+                "Reimu's simple lifestyle still crossing with her friend's mathematical and actively lifestyle."
             ]
         },
         "58_0": {
+            "lines": [
+                "<c$Ending　No.04　— Clash of the Lands' Daily Life$>"
+            ]
+        },
+        "59_0": {
             "lines": [
                 "<c$Congratulations!$>",
                 "<c$Congratulations on your No Continue Clear!$>"

@@ -103,8 +103,8 @@
         },
         "20_0": {
             "lines": [
-                "<r$Ran  >I don't have asked her, but I am sure",
-		"<l$>that's one of the many reasons why she should have send me here."
+                "<r$Ran  >I don't have asked her, but that's probably",
+		"<l$>one of the reasons why she sent me here."
             ]
         },
         "21_0": {
@@ -180,7 +180,7 @@
         },
         "35_0": {
             "lines": [
-                "<r$Ran  >I didn't say that~."
+                "<r$Ran  >I didn't say that~"
             ]
         },
         "36_0": {

@@ -123,7 +123,7 @@
         },
         "24_0": {
             "lines": [
-                "<r$Marisa  >Whatever, I just want more protagonism-."
+                "<r$Marisa  >Whatever, I just want more protagonism-"
             ]
         },
         "25_0": {
@@ -158,7 +158,7 @@
         },
         "31_0": {
             "lines": [
-                "<r$Okina  >Heheh. I love how the little warrior is sometimes so sensible~."
+                "<r$Okina  >Heheh. I love how the little warrior is sometimes so sensible~"
             ]
         },
         "32_0": {
@@ -184,45 +184,50 @@
         },
         "36_0": {
             "lines": [
-                "<r$Okina  >And there's that change of attitude-..."
+                "<r$Okina  >And there's that change of attitude..."
             ]
         },
         "37_0": {
             "lines": [
-                "Marisa had a pending setting of score."
+                "<r$Marisa  >Well, I didn't forget our setting of score!"
             ]
         },
         "38_0": {
             "lines": [
-                "From the reject of Okina to not participate in the \"incident\" she felt outraged."
+                "Marisa had a pending setting of score."
             ]
         },
         "39_0": {
             "lines": [
-                "But a meeting with a friend paused it."
+                "From the reject of Okina to not participate in the \"incident\" she felt outraged."
             ]
         },
         "40_0": {
             "lines": [
-                "However, Marisa is still forgetting about Caty's personal space."
+                "But a meeting with a friend paused it."
             ]
         },
         "41_0": {
             "lines": [
-                "Yet Marisa wanted some more work."
+                "However, Marisa is still forgetting about Caty's personal space."
             ]
         },
         "42_0": {
             "lines": [
-                "So Okina tried to reach an agreement with her."
+                "Yet Marisa wanted some more work."
             ]
         },
         "43_0": {
             "lines": [
-                "<c$Ending　No.15　— Spontaneous Affection$>"
+                "So Okina tried to reach an agreement with her."
             ]
         },
         "44_0": {
+            "lines": [
+                "<c$Ending　No.15　— Spontaneous Affection$>"
+            ]
+        },
+        "45_0": {
             "lines": [
                 "<c$Congratulations!$>",
                 "<c$Congratulations on your No Continue Clear!$>"
